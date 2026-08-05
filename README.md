@@ -1,4 +1,4 @@
-# DEMAE / DAPKD-CFSL
+# DAPKD-CFSL
 
 This repository implements hyperspectral image classification with few labeled samples.  The code now follows a standard deep-learning workflow:
 
