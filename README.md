@@ -1,4 +1,4 @@
-# DAPKD-CFSL
+# DAPKD-CFSL:Diffusion-Augmented Cross-Domain Prototypical Knowledge Distillation for Few-Shot Learning in Hyperspectral Image Classification
 
 This repository implements hyperspectral image classification with few labeled samples.  The code now follows a standard deep-learning workflow:
 
