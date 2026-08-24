@@ -189,56 +189,6 @@ Spectral bands:            100
 
 During this stage, DAPKD-CFSL jointly performs few-shot classification and global-local prototype knowledge distillation.
 
-## Method
-
-### Diffusion-Augmented Pretraining
-
-The **DA-PT** module combines diffusion modeling, masked autoencoding, and domain-adversarial learning.
-
-Visible source-domain samples and masked target-domain samples are jointly processed through denoising and reconstruction tasks. A domain discriminator with gradient reversal is introduced into the intermediate feature space to encourage the encoder to extract domain-invariant representations.
-
-The pretraining objective is:
-
-```text
-L_pretrain = L_diff + L_mse + L_adv
-```
-
-### Dual-Branch Spatial-Spectral Attention
-
-The **DB-SSA** module enhances hyperspectral representations through two complementary branches:
-
-- a spatial branch for extracting local spatial context;
-- a spectral branch for modeling spectral dependencies and dynamically weighting informative bands.
-
-The resulting spatial and spectral responses are jointly used to emphasize discriminative features before few-shot classification and knowledge distillation.
-
-### Global-Local Prototype Knowledge Distillation
-
-The **GL-PKD** module consists of a:
-
-- teacher network;
-- student network;
-- historical student network.
-
-The teacher extracts target-domain class prototypes and guides the student through global prototype alignment.
-
-Meanwhile, the historical student provides local contrastive supervision, encouraging samples from the same class to become more compact while enlarging the separation between different classes.
-
-The prototype distillation objective is:
-
-```text
-L_PKD = L_CE + λ1 L_global + λ2 L_local
-```
-
-The weighting coefficients are dynamically adjusted during training.
-
-### Overall Objective
-
-The complete downstream objective combines few-shot learning, prototype knowledge distillation, and SNR-enhanced supervision:
-
-```text
-L_all = L_fsl + L_PKD + L_SNR
-```
 
 ## Evaluation
 
