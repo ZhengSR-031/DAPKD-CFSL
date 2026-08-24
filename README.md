@@ -26,7 +26,7 @@ DAPKD-CFSL is a cross-domain few-shot learning framework for hyperspectral image
 ## Framework
 
 <div align="center">
-  <img src="assets/DAPKD-CFSL_framework.png" width="95%" alt="DAPKD-CFSL Framework">
+  <img src="dapkd-cfsl.png" width="95%" alt="DAPKD-CFSL Framework">
 </div>
 
 <div align="center">
